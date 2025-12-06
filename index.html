@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Letter Matching Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <img src="lgrm.png" alt="Logo" class="nav-logo">
+            <button class="cta-button">About</button>
+        </div>
+    </nav>
+
+    <div class="container">
+        <header>
+            <h1>Letter Match</h1>
+            <p class="subtitle">Match the fruits!</p>
+        </header>
+
+        <div class="game-info">
+            <div class="info-item">
+                <span class="label">Moves:</span>
+                <span id="moves">0</span>
+            </div>
+            <div class="info-item">
+                <span class="label">Matches:</span>
+                <span id="matches">0/8</span>
+            </div>
+            <div class="info-item">
+                <span class="label">Time:</span>
+                <span id="timer">0:00</span>
+            </div>
+            <button id="resetBtn" class="reset-btn">New Game</button>
+        </div>
+
+        <div class="game-board" id="gameBoard">
+            <!-- Cards will be dynamically generated -->
+        </div>
+
+        <div id="winMessage" class="win-message hidden">
+            <div class="win-content">
+                <h2>🎉 Congratulations! 🎉</h2>
+                <p>You matched all the letters!</p>
+                <div class="win-stats">
+                    <p>Moves: <span id="finalMoves">0</span></p>
+                    <p>Time: <span id="finalTime">0:00</span></p>
+                </div>
+                <button id="playAgainBtn" class="play-again-btn">Play Again</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="aboutMessage" class="win-message hidden">
+        <div class="win-content">
+            <h2>Learn more about me</h2>
+            <a href="https://portfolio-cyan-theta-68.vercel.app/" target="_blank" class="checkout-btn">Check out</a>
+            <button id="closeAboutBtn" class="play-again-btn" style="margin-top: 15px;">Close</button>
+        </div>
+    </div>
+
+    <footer>
+        <p class="footer-slogan">Elevating your presence, byte by brilliant byte.</p>
+        <div class="social-icons">
+            <a href="https://github.com/esh7n" target="_blank"><img src="social_icon/icons8-github.svg" alt="GitHub"
+                    class="social-icon"></a>
+            <a href="https://t.me/eshan0617" target="_blank"><img src="social_icon/icons8-telegram.svg" alt="Telegram"
+                    class="social-icon"></a>
+            <a href="https://www.linkedin.com/in/mohammad-al-johany-b04849255/" target="_blank"><img
+                    src="social_icon/icons8-linkedin.svg" alt="LinkedIn" class="social-icon"></a>
+            <a href="#" target="_blank"><img src="social_icon/icons8-discord.svg" alt="Discord" class="social-icon"></a>
+            <a href="https://www.facebook.com/eshan.j.2024/" target="_blank"><img src="social_icon/icons8-facebook.svg"
+                    alt="Facebook" class="social-icon"></a>
+            <a href="https://x.com/esh7nn" target="_blank"><img src="social_icon/icons8-x.svg" alt="X"
+                    class="social-icon"></a>
+        </div>
+        <p>&copy; 2025 Mohammad Al Johany. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
